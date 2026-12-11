@@ -1,0 +1,117 @@
+/target
+
+# ============================================================
+# AURA GPT — GIT IGNORE
+# Rust | AI Infrastructure | Model Development
+# ============================================================
+
+# ----------------------------
+# Rust build artifacts
+# ----------------------------
+/target/
+**/*.rs.bk
+
+# ----------------------------
+# Environment and secrets
+# ----------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# ----------------------------
+# Model artifacts
+# ----------------------------
+*.safetensors
+*.gguf
+*.ggml
+*.onnx
+*.pt
+*.pth
+*.bin
+*.model
+*.ckpt
+*.checkpoint
+
+# Model checkpoints and generated weights
+/checkpoints/*
+!/checkpoints/.gitkeep
+
+/models/*
+!/models/.gitkeep
+
+# ----------------------------
+# Generated datasets and caches
+# ----------------------------
+/data/generated/
+/data/cache/
+/data/private/
+/data/processed/
+
+*.cache
+*.tmp
+*.temp
+
+# Preserve curated source datasets and documentation.
+# Review data licensing and privacy before committing datasets.
+
+# ----------------------------
+# Logs and runtime output
+# ----------------------------
+*.log
+/logs/
+/tmp/
+/temp/
+*.pid
+*.seed
+
+# ----------------------------
+# Rust tooling
+# ----------------------------
+**/*.profraw
+*.dSYM/
+
+# ----------------------------
+# IDE and editor files
+# ----------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# ----------------------------
+# Operating system files
+# ----------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ----------------------------
+# Coverage and profiling
+# ----------------------------
+/coverage/
+/profraw/
+*.gcda
+*.gcno
+
+# ----------------------------
+# Documentation build output
+# ----------------------------
+/site/
+/book/
+
+# ----------------------------
+# Temporary files
+# ----------------------------
+*.bak
+*.orig
+*.old
