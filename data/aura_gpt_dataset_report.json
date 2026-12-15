@@ -1,0 +1,41 @@
+{
+  "dataset_name": "Aura GPT General Knowledge Dataset",
+  "version": "1.0",
+  "records": 500,
+  "unique_ids": 500,
+  "unique_questions": 500,
+  "categories": {
+    "astronomy": 25,
+    "biology": 25,
+    "chemistry": 25,
+    "civics_law": 25,
+    "computer_science": 25,
+    "data_ai": 25,
+    "economics": 25,
+    "engineering": 25,
+    "environment": 25,
+    "geography": 25,
+    "health_science": 25,
+    "history": 25,
+    "india": 25,
+    "literature_language": 25,
+    "mathematics": 25,
+    "mathematics_statistics": 25,
+    "physics": 25,
+    "programming": 25,
+    "science": 25,
+    "technology": 25
+  },
+  "format": "JSONL; one UTF-8 JSON object per line",
+  "fields": [
+    "id",
+    "category",
+    "question",
+    "answer"
+  ],
+  "recommended_split": {
+    "train": 450,
+    "validation": 50
+  },
+  "note": "Introductory educational corpus. Review facts and citations before production or high-stakes use."
+}
